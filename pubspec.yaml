@@ -1,0 +1,25 @@
+name: flutter_build_progress
+description: >-
+  A real progress bar with percent and ETA for flutter build and flutter run.
+  Learns how long your own builds take, per project, target and mode.
+version: 0.1.0
+homepage: https://github.com/seymur-qasimov26/flutter_build_progress
+repository: https://github.com/seymur-qasimov26/flutter_build_progress
+issue_tracker: https://github.com/seymur-qasimov26/flutter_build_progress/issues
+
+topics:
+  - cli
+  - build
+  - progress
+  - developer-tools
+
+environment:
+  sdk: ^3.14.0
+
+executables:
+  fbp: flutter_build_progress
+  flutter_build_progress: flutter_build_progress
+
+dev_dependencies:
+  lints: ^6.1.0
+  test: ^1.33.0
