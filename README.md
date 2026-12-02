@@ -87,3 +87,8 @@ tracker.finish(success: exitCode == 0);
 ## License
 
 MIT
+
+
+## Author
+
+Created with ❤️ by [Seymur Qasimov](https://github.com/seymur-qasimov26)
